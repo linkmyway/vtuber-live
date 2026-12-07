@@ -949,6 +949,25 @@ export const ROSTER: RosterEntry[] = [
   // そぴあ：紫发黄挑染、科学系造型）。卡面只写现名现信息。
   yt("kyoko", "百灯京子", "百灯キョーコ", "hololive", "hololive 新组合「アソビ★まわり隊！」成员，组合「最強」担当，拿着扩音器的情热系ヒーローポリス（读作ひゃくとう きょーこ），2026-09-25 出道；约 34.7 万订阅、周增约 4,000，出道两个月势头正热。", "杂谈,游戏,新人", 283, "UCSjQDxud2HkAO2DVD3lwxmw", "@HyakutoKyoko"),
   yt("sopia", "宙科索菲亚", "宙科そぴあ", "hololive", "hololive 新组合「アソビ★まわり隊！」成员，组合「ひらめき」担当，自称天才宇宙飞行士的科学系 VTuber（读作そらしな そぴあ），2026-09-24 出道；约 33.9 万订阅、周增约 4,000，科学杂谈独一档。", "杂谈,科学,新人", 284, "UCROQtXcp2loQEmvpe5rhJzQ", "@SorashinaSopia"),
+  // ---- 周报自动入选批（2026-12-07：本周周报正式入选 5 人，逐人官方核验） ----
+  // 核验方式与历批相同：YouTube 频道页回读 canonical / externalId +
+  // vanity handle + og:title 三项对上本人，头像取该频道 og:image 存入
+  // 自有素材并看图确认。柘榴シロ的 handle 由任务给定的频道 ID
+  // UCPmcUzR-kh8hGVbNdYU84EA 回读 vanityChannelUrl 解析为 @Shiro_zakuro。
+  // 五人均为单平台（YouTube），主平台即 YouTube，不入 PRIMARY_PLATFORM 表。
+  {
+    slug: "elia", name: "Elia Stellaria", nameAlt: "Elia Stellaria", region: "en", agency: "V-Dere",
+    reason: "英圈独立女 V，本周涨 1.8 万，增速领跑。", tags: "游戏,杂谈", sortRank: 285,
+    channels: [{ platform: "youtube", accountId: "UCO4zMaYBEzdYISfeoO6ip_Q", handle: "@EliaStellaria", url: "https://www.youtube.com/@EliaStellaria", appUrl: "youtube://www.youtube.com/@EliaStellaria" }],
+  },
+  {
+    slug: "amalee", name: "AmaLee", nameAlt: "Monarch", region: "en", agency: "个人势",
+    reason: "英圈翻唱女王，Monarch 人设，歌回与游戏兼备。", tags: "歌,游戏", sortRank: 286,
+    channels: [{ platform: "youtube", accountId: "UC8THb_fnOptyVgpi3xuCd-A", handle: "@LeeandLie", url: "https://www.youtube.com/@LeeandLie", appUrl: "youtube://www.youtube.com/@LeeandLie" }],
+  },
+  yt("kizunaai", "绊爱", "キズナアイ", "Kizuna AI Inc.", "虚拟偶像元祖，本周涨 1 万，订阅约 314 万。", "歌,杂谈,游戏", 287, "UC4YaOt1yT-ZeyB0OmxHgolA", "@AIChannel"),
+  yt("zakuro", "柘榴シロ", "Zakuro Shiro", "321.inc", "「菲律宾来信」短视频出圈后稳涨，本周 +9,000。", "歌,杂谈,游戏", 288, "UCPmcUzR-kh8hGVbNdYU84EA", "@Shiro_zakuro"),
+  yt("purinlalamode", "ぷりん・らら・もーど", "Purin･Lala･Mode", "NIJISANJI", "彩虹社新人，本周 +12,000，订阅破 11 万。", "游戏,杂谈", 289, "UCIxiVz8JLYTMXexmLh92S6A", "@PurinLalaMode"),
 ];
 
 // ---------------------------------------------------------------------------
