@@ -741,14 +741,13 @@ export const ROSTER: RosterEntry[] = [
   yt("chocolat", "ココ・ショコラ", "ここ・しょこら", "个人势", "情景语音与 ASMR 系 VTuber；现频道名为「Chocolate Ch.ここ・しょこら」，2026-10 旧名义「最后的配信」后仍在同一频道继续配信与投稿。", "ASMR,情景语音,歌", 227, "UC_dViuf0E84OZz2n6JzSovA", "@C-Chocolat0707"),
   yt("mochizuki", "餅月なこ", "Mochizuki Naco", "个人势", "个人势，频道约 32 万订阅，每周四、日固定 KU100 ASMR 配信，2026-11 仍在播。", "ASMR,KU100,睡眠导入", 228, "UCzqQYhCoGsQhzUjtFjppW1Q", "@naco_mochizuki"),
   yt("kohaku", "琥珀ねね", "Kohaku Nene", "个人势", "雪豹系 VTuber，个人势（La Peche Party 成员），KU100 睡眠导入 ASMR，频率不高但持续在播，2026-10 有新 ASMR 配信。", "ASMR,KU100,睡眠导入", 229, "UC3uoOH4N2F4T9FyAGDwM6Ow", "@kohakunene"),
-  yt("reikira", "れいきら", "Reikira", "个人势", "个人势，耳舐め ASMR 专门；旧 10 万订阅频道消失后多次重建，现行主频道仍在投稿与配信（另有投稿频道 @O7O7ASMRkira 未收录）。", "ASMR,耳舐め,KU100", 230, "UCgT_686ndokzUj7Ra56g6OQ", "@vtuber1224"),
+  yt("reikira", "れいきら", "Reikira", "个人势", "个人势，耳舐め ASMR 专门；旧 10 万订阅频道消失后多次重建，现行主频道仍在投稿与配信（另有投稿频道 @O7O7ASMRkira 未收录）。", "ASMR,耳舐め,KU100", 230, "UC6Lgw9alu5Y8ysnmvy6Qa2A", "@O7O7ASMRkira"),
   yt("emmamarr", "EmmaMarr", "EmmaMarr", "个人势", "日本 ASMR VTuber，投稿型为主，耳かき与耳はむ ASMR 持续更新，2026-11 有新作。", "ASMR,耳かき", 231, "UCc01DNoHeMy2kK9gNIhl4fw", "@EmmaMarr"),
   yt("sakurane", "桜音エリカ", "Sakurane Elika", "个人势", "ASMR 配信者，耳ふぅ与囁き为招牌，2026-11 仍高频开播；另有 Twitch 账号以游戏为主，未收录。", "ASMR,囁き,耳ふぅ", 232, "UCZ3pa-Ps7K_sh1ejEFxTzHg", "@SakuraneELika"),
   {
     slug: "suzuki", name: "鈴木ゆら", nameAlt: "Suzuki Yura", region: "jp", agency: "アオハライブ",
     reason: "アオハライブ所属的 ASMR 担当，KU100 耳責め为招牌；YouTube 与 Twitch 双栖，2026-11 在 Twitch 几乎每日 ASMR 开播。", tags: "ASMR,KU100,游戏", sortRank: 233,
     channels: [
-      { platform: "youtube", accountId: "UCRs6zMzOcSNAqOLTpW-c3-A", handle: "@鈴木ゆらASMR", url: "https://www.youtube.com/@鈴木ゆらASMR", appUrl: "youtube://www.youtube.com/@鈴木ゆらASMR" },
       { platform: "twitch", accountId: "suzukiyura", handle: "suzukiyura", url: "https://www.twitch.tv/suzukiyura", appUrl: "twitch://stream/suzukiyura" },
     ],
   },
