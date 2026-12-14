@@ -267,6 +267,8 @@ import amalee from "./assets/avatars-sm/amalee.jpg";
 import kizunaai from "./assets/avatars-sm/kizunaai.jpg";
 import zakuro from "./assets/avatars-sm/zakuro.jpg";
 import purinlalamode from "./assets/avatars-sm/purinlalamode.jpg";
+import akubi from "./assets/avatars-sm/akubi.jpg";
+import layna from "./assets/avatars-sm/layna.jpg";
 
 const AVATARS: Record<string, string> = {
   marine, pekora, suisei, miko, fubuki, ayame, haato, matsuri, kotone, asagi,
@@ -293,6 +295,7 @@ const AVATARS: Record<string, string> = {
   tsuzuri, mela, mayoi, mitama,
   maou, kyoko, sopia,
   elia, amalee, kizunaai, zakuro, purinlalamode,
+  akubi, layna,
 };
 
 type Board = ApiResponse<typeof api, "getBoard">;

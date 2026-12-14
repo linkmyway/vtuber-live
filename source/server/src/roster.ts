@@ -967,6 +967,19 @@ export const ROSTER: RosterEntry[] = [
   yt("kizunaai", "绊爱", "キズナアイ", "Kizuna AI Inc.", "虚拟偶像元祖，本周涨 1 万，订阅约 314 万。", "歌,杂谈,游戏", 287, "UC4YaOt1yT-ZeyB0OmxHgolA", "@AIChannel"),
   yt("zakuro", "柘榴シロ", "Zakuro Shiro", "321.inc", "「菲律宾来信」短视频出圈后稳涨，本周 +9,000。", "歌,杂谈,游戏", 288, "UCPmcUzR-kh8hGVbNdYU84EA", "@Shiro_zakuro"),
   yt("purinlalamode", "ぷりん・らら・もーど", "Purin･Lala･Mode", "NIJISANJI", "彩虹社新人，本周 +12,000，订阅破 11 万。", "游戏,杂谈", 289, "UCIxiVz8JLYTMXexmLh92S6A", "@PurinLalaMode"),
+  // ---- 周报自动入选批（2026-12-14：本周周报正式入选 2 人，逐人官方核验） ----
+  // 核验方式与历批相同：YouTube 频道页回读 canonical / externalId +
+  // vanityChannelUrl + og:title 三项对上本人，头像取该频道 og:image 存入
+  // 自有素材并看图确认。两人均为单平台（YouTube），主平台即 YouTube，
+  // 不入 PRIMARY_PLATFORM 表。あくび・でもんすぺーど所属 MillionProduction
+  // （ミリプロ）SONA，agency 沿用名册既有写法 "Millipro"，与同社
+  // 旋風マヨイ、海琳あおい同组。
+  yt("akubi", "あくび・でもんすぺーど", "Akubi Demonspade", "Millipro", "ミリプロ SONA，本周 +5,000 稳涨，订阅约 54.8 万。", "歌,杂谈,游戏", 290, "UC5SSy3julTJHzmExQJjLUkw", "@Akubi.demonspade"),
+  {
+    slug: "layna", name: "Layna Lazar", nameAlt: "Layna Lazar", region: "en", agency: "个人势",
+    reason: "英圈恐怖游戏女 V，本周 +3,000，订阅约 10.5 万。", tags: "游戏,恐怖,杂谈", sortRank: 291,
+    channels: [{ platform: "youtube", accountId: "UC6MGkLxb-3CEULy7aQtY58w", handle: "@LaynaLazar", url: "https://www.youtube.com/@LaynaLazar", appUrl: "youtube://www.youtube.com/@LaynaLazar" }],
+  },
 ];
 
 // ---------------------------------------------------------------------------
